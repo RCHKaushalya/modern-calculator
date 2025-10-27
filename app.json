@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "modern-calculator",
+    "name": "Modern Calculator",
     "slug": "modern-calculator",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.appu88.moderncalculator"
     },
     "web": {
       "output": "static",
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "701ffaec-7c91-4a94-bdbf-4cd33e6e456d"
+      }
     }
   }
 }
